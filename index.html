@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple 2D Fight Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Simple 2D Fight Simulator</h1>
+        <div class="instructions">
+            <p>Use arrow keys to move • Press SPACEBAR to attack • Press R to restart after game ends</p>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div class="game-info">
+            <div class="health-container">
+                <div class="player-health">
+                    <label>Player Health:</label>
+                    <div class="health-bar">
+                        <div id="playerHealthBar" class="health-fill"></div>
+                    </div>
+                </div>
+                <div class="enemy-health">
+                    <label>Enemy Health:</label>
+                    <div class="health-bar">
+                        <div id="enemyHealthBar" class="health-fill"></div>
+                    </div>
+                </div>
+            </div>
+            <div id="gameStatus" class="game-status"></div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
