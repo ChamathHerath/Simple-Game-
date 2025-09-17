@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    font-family: 'Arial', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    margin: 0 0 10px 0;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.instructions {
+    margin-bottom: 15px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+#gameCanvas {
+    border: 3px solid #fff;
+    border-radius: 5px;
+    background: #000;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.game-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.health-container {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.player-health,
+.enemy-health {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.player-health label {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.enemy-health label {
+    color: #f44336;
+    font-weight: bold;
+}
+
+.health-bar {
+    width: 150px;
+    height: 20px;
+    background: #333;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.health-fill {
+    height: 100%;
+    transition: width 0.3s ease;
+    border-radius: 8px;
+}
+
+#playerHealthBar {
+    background: linear-gradient(90deg, #4CAF50, #8BC34A);
+    width: 100%;
+}
+
+#enemyHealthBar {
+    background: linear-gradient(90deg, #f44336, #FF5722);
+    width: 100%;
+}
+
+.game-status {
+    font-size: 18px;
+    font-weight: bold;
+    min-height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.game-status.victory {
+    color: #4CAF50;
+    text-shadow: 0 0 10px #4CAF50;
+}
+
+.game-status.defeat {
+    color: #f44336;
+    text-shadow: 0 0 10px #f44336;
+}
